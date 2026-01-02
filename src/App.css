@@ -1,0 +1,9 @@
+.container{
+  display: flex;
+  gap : 40px ;
+  font-size: larger;
+  flex-direction: column;
+  width: 100px;
+  align-items: center;
+  margin-left: 100px;
+}
